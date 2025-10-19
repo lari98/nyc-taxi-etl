@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+__pycache__/
+
+# SQLite database & data
+db/
+data/
+
+# System files
+*.log
+*.tmp
+*.pyc
+*.pyo
+
+# OS / VSCode junk
+.DS_Store
+Thumbs.db
+.vscode/
